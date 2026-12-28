@@ -1,0 +1,4 @@
+interface:
+  display_name: "Structure Story"
+  short_description: "Structure stories, arguments and performances"
+  default_prompt: "Use $forma-structure-story for this video editorial task."

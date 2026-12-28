@@ -1,0 +1,4 @@
+interface:
+  display_name: "Direct"
+  short_description: "Choose treatments and the right execution engine"
+  default_prompt: "Use $forma-direct for this video editorial task."

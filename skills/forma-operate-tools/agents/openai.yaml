@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forma Operate Tools"
+  short_description: "Plan and execute operate tools"
+  default_prompt: "Use $forma-operate-tools for the relevant part of this video project."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forma Record Demos"
+  short_description: "Plan, record and edit coherent software demonstrations"
+  default_prompt: "Use $forma-record-demos to plan and capture the software evidence this video needs."

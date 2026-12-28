@@ -1,0 +1,4 @@
+interface:
+  display_name: "Source Assets"
+  short_description: "Find, verify and acquire relevant media assets"
+  default_prompt: "Use $forma-source-assets for this video editorial task."

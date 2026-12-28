@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forma"
+  short_description: "Video editorial judgment and selective skill routing"
+  default_prompt: "Use $forma for this video editorial task."

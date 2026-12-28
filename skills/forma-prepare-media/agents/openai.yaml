@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forma Prepare Media"
+  short_description: "Plan and execute prepare media"
+  default_prompt: "Use $forma-prepare-media for the relevant part of this video project."

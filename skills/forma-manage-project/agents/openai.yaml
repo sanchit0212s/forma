@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forma Manage Project"
+  short_description: "Plan and execute manage project"
+  default_prompt: "Use $forma-manage-project for the relevant part of this video project."

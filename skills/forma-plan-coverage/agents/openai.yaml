@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forma Plan Coverage"
+  short_description: "Plan and execute plan coverage"
+  default_prompt: "Use $forma-plan-coverage for the relevant part of this video project."

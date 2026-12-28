@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forma Edit Picture"
+  short_description: "Plan and execute edit picture"
+  default_prompt: "Use $forma-edit-picture for the relevant part of this video project."

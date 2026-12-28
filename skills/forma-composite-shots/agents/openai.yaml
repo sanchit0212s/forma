@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forma Composite Shots"
+  short_description: "Plan and execute composite shots"
+  default_prompt: "Use $forma-composite-shots for the relevant part of this video project."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Study Style"
+  short_description: "Explain how editorial choices create an effect"
+  default_prompt: "Use $forma-study-style for this video editorial task."

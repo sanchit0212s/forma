@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Media"
+  short_description: "Understand footage, sound, timing and source limits"
+  default_prompt: "Use $forma-analyze-media for this video editorial task."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forma Guardian"
+  short_description: "Keep Forma tasks governed by relevant skills and evidence"
+  default_prompt: "Use $forma-guardian to audit this Forma task, correct workflow drift, and verify the relevant skills are applied before completion."

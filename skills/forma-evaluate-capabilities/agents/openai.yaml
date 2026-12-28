@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluate Capabilities"
+  short_description: "Check skill behavior and operational evidence"
+  default_prompt: "Use $forma-evaluate-capabilities for this video editorial task."
